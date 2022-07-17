@@ -19,7 +19,7 @@ Terms:
 * Precision: the grip is formed by the fingertips.
 
 
-![alt text](https://drive.google.com/file/d/1gBR5jK-WYAGmkfUlt9wo-gvJrPSl-B2j/view?usp=sharing)
+![alt text](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/illustrations/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png)
 
 
 | Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
