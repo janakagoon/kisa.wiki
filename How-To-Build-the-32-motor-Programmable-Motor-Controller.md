@@ -1,6 +1,4 @@
-## Appendix C: How To Build the 32-motor Programmable Motor Controller
-
-For the actuator to perform grips, we need to power the motors in the arm in a coordinated manner. To enable this we built a programmable motor controller which can control up to 32 electric motors.
+For the robotic actuator to perform grips, we need to power the motors in the arm in a coordinated manner. To enable this we built a programmable motor controller which can control up to 32 electric motors.
 
 We believe this device and the software libraries written to command it, to be generally useful, and thus have provided the design for the controller and the software here for free.
 
