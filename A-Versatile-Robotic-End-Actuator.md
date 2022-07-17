@@ -67,6 +67,8 @@ The location of the QR code on this line can be obtained by calculating the dist
 
 Step 3: Once the location of a sufficient number of QR codes are obtained, we can solve for the configuration of the hand as follows.
 
+![](https://github.com/janakagoon/kisa/blob/main/misc/images/index-finger-vectors-and-angles.png?raw=true)
+
 
 ## Appendix C: How to build the 32-motor motor controller and software libraries to command it.
 
