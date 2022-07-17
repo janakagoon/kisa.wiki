@@ -22,7 +22,10 @@ Terms:
 
 | Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
 | :--- | :--- | :--- | :--- | :--- |
-| Heavy Wrap - Large Diameter |![](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/illustrations/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png?raw=true)| | | |
+| Heavy Wrap - Large Diameter |![](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/illustrations/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png?raw=true)| Power 
+Prehensile
+Prismatic
+ | Yes | ![](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/images/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png)|
 
 
 ## Appendix B: Solution To The QR-Code Based Optical Configuration Detection Problem.
