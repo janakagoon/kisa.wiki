@@ -6,6 +6,22 @@
 
 ### Appendix A: List of Supported Grips
 
+Cutkosky and Wright (1986b) studied various hand grasps used by technicians in a machine shop. Based on their observations they generated a taxonomy for human grips. They identified 16 grasps used in such a work environment.
+
+We have listed these below and noted whether or not they can be performed by the robotic actuator (RA). 
+
+Terms:
+* Prehensile: Grabbing with fingers.
+* Non-prehensile: Involves no grabbing.
+* Prismatic: Grabbing like a cylinder.
+* Circular: Grabbing like a ball.
+* Power: Grip formed by the inner surfaces of the fingers and palm.
+* Precision: the grip is formed by the fingertips.
+
+| Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
+| :--- | :--- | :--- | :--- | :--- |
+| Heavy Wrap - Large Diameter | ![Heavy Wrap - Large Diameter](/https://drive.google.com/file/d/1gBR5jK-WYAGmkfUlt9wo-gvJrPSl-B2j/view?usp=sharing "Heavy Wrap - Large Diameter") | | | |
+
 ### Appendix B: Solution To The QR-Code Based Optical Configuration Detection Problem.
 
 ### Appendix C: How to build the 32-motor motor controller and software libraries to command it.
