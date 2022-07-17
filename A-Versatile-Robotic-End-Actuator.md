@@ -16,7 +16,7 @@ Terms:
 * Power: Grip formed by the inner surfaces of the fingers and palm.
 * Precision: the grip is formed by the fingertips.
 
-(The illustrations of the graphs are taken from "Human Grasp Hoices and Robotic Grasp Analysis" by Cutkosky and Howe. Copyright belongs to the original owner M. J. Dowling and Robotics Institute, Carnegie-Mellon University)
+<small>The illustrations of the graphs are taken from "Human Grasp Choices and Robotic Grasp Analysis" by Cutkosky and Howe. Copyright belongs to the original owner M. J. Dowling and Robotics Institute, Carnegie-Mellon University</small>
 
 | Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
 | :--- | :--- | :--- | :--- | :--- |
