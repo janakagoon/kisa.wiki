@@ -41,5 +41,16 @@ Terms:
 
 ## Appendix B: Solution To The QR-Code Based Optical Configuration Detection Problem.
 
+Optical configuration detection consists of three steps:
+
+1. Detecting all the observable QR codes in a video feed.
+2. Calculating the position of each QR code in the real world coordinate system.
+3. Solving for the joint flex angle using position of the QR codes obtained in step 2.
+
+Step 1 is achieved by detecting the QR codes and their bounding boxes in the video frame. There are existing cloud services that use ML to achieve this with high accuracy.
+
+![](https://github.com/janakagoon/kisa/blob/main/misc/images/QR-code-annotation.png?raw=true)
+
+
 ## Appendix C: How to build the 32-motor motor controller and software libraries to command it.
 
