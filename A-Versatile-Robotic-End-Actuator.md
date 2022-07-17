@@ -22,9 +22,38 @@ Terms:
 
 | Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
 | :--- | :--- | :--- | :--- | :--- |
+
 | Heavy Wrap - Large Diameter |![](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/illustrations/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png?raw=true)| Power, Prehensile, Prismatic | Yes | ![](https://raw.githubusercontent.com/janakagoon/kisa/main/misc/grips/images/1%20-%20Heavy%20Wrap%20-%20Large%20Diameter.png)|
+
 | Heavy Wrap - Small Diameter |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/2%20-%20Heavy%20Wrap%20-%20Small%20Diameter.png?raw=true)| Power, Prehensile, Prismatic | No | |
 
+| Medium Wrap |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/3%20-%20Medium%20Wrap.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Abducted Thumb |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/4%20-%20Abducted%20Thumb.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Light Tool |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/5%20-%20Light%20Tool.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Thumb-4 Finger |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/6%20-%20Thumb-4%20Fingers.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Thumb-3 Finger |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/7%20-%20Thumb-3%20Fingers.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Thumb-2 Finger |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/8%20-%20Thumb-2%20Fingers.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Thumb-Index Finger |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/9%20-%20Thumb-Index%20Finger.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Power-Disk |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/10%20-%20Power%20Disk.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Power Sphere |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/11%20-%20Power%20Sphere%20.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Precision Disk |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/12%20-%20Precision%20Disk.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Precision Sphere |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/13%20-%20Precision%20Sphere.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Tripod |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/14%20-%20Tripod.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Platform |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/15%20-%20Platform.png?raw=true)| Power, Prehensile, Prismatic | No | |
+
+| Lateral Pinch |![](https://github.com/janakagoon/kisa/blob/main/misc/grips/illustrations/16%20-%20Lateral%20Pinch.png?raw=true)| Power, Prehensile, Prismatic | No | |
 
 ## Appendix B: Solution To The QR-Code Based Optical Configuration Detection Problem.
 
