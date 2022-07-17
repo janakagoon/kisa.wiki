@@ -26,9 +26,9 @@ The relay boards are then stacked on top of the Raspberry Pi, connecting to the 
 
 The Raspberry PI OS comes with an I2C driver, however it is disabled by default and must be turned on, in the boot settings. See here for details: https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
 
-Once enabled, this device file will be created in the file system: /dev/i2c-1
+Once enabled, this device file will be created in the file system: `/dev/i2c-1`
 
-An application running on the Raspberry Pi can get the state of a relay and turn a relay on/off by reading and writing byte values to and from an offset into this file. The offset is calculated using the board id - a number in the range of 0 and 5 - and the relay id, of each board - a number in the range of 1 and 8. The details on how to do this offset calculation is found in the github project shared here.
+An application running on the Raspberry Pi can get the state of a relay and turn a relay on/off by reading and writing byte values to and from an offset into this file. The offset is calculated using the board id - a number in the range of 0 and 5 - and the relay id, of each board - a number in the range of 1 and 8. The details on how to do this offset calculation is found in the github project shared below.
 
 Pairs of relays are then wired together to make H-bridges which are then directly attached to the arm motors and an appropriate power supply.
 
@@ -38,7 +38,6 @@ Each relay board has 8 relays, so you can make 4 H-bridges on each board.
 
 This power supply provides -12V and +12V connectors, so together they can power motors requiring 24V DC power source. 
 
-
 The schematic of the H-Bridge:
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/relay-schema.png?raw=true)
@@ -47,12 +46,10 @@ You will need to wire together pairs of relays on each board as shown, according
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/detail-relay-to-h-bridge.png?raw=true)
 
-Relay 1 and relay 2's +12 volt connector - the red wires - are connected together and then plugged in to the power supply's +12 connector
+* Relay 1 and relay 2's +12 volt connector - the red wires - are connected together and then plugged in to the power supply's +12 connector
+* Relay 1 and relay 2's -12 volt connector - the blue wires - are connected together and plugged in to the power supply's -12 V connector
+* The relay 1's COM connector - the white wire - and relay 2's COM connector - the black wire - are connected to the motor's terminals.
 
-Relay 1 and relay 2's -12 volt connector - the blue wires - are connected together and plugged in to the power supply's -12 V connector
-
-The relay 1's COM connector - the white wire - and relay 2's COM connector - the black wire - are connected to the motor's terminals.
-
-The software libraries that can be used to command this motor contoller is found here:
+The software libraries that can be used to command this motor controller is found here:
 
 https://github.com/janakagoon/kisa/tree/main/lib
