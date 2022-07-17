@@ -69,6 +69,57 @@ Step 3: Once the location of a sufficient number of QR codes are obtained, we ca
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/index-finger-vectors-and-angles.png?raw=true)
 
+Let's say we are trying to figure out the configuration of the Index Finger.
+
+With reference to the figure above, this configuration is fully described by:
+
+The rotation of the wrist around to the y-axis in the world coordinate system: wrist,
+The rotation of the wrist around to the x-axis in the world coordinate system: wrist, 
+The rotation of the finger spreading bearing of the index finger, from the straight position of the finger:  index rot
+
+
+
+
+
+
+The flex of the base joint of the index finger, from the straight position, relative to the palm:  index base
+The flex of the middle joint, from the straight position relative to the previous segment:  index middle. When the middle segment is parallel to the base segment then this angle is zero.
+
+
+The flex of the tip joint, from the straight position relative to the previous segment:  index tip. When the tip segment is parallel to the middle segment, then this angle is zero.
+
+To fully describe the configuration of the index finger, we need to solve for these angles.
+
+Now let us derive the positions of all the QR codes - whose locations are known in the world coordinate system, in terms of the angles and vectors described above.
+
+For simplicity, let's assume the QR codes are located at the following locations:
+
+The QR code at the center of the wrist: Qwrist
+The QR code at the point where the palm meets the finger, around which it rotates when spreading in and out: Qindex rot
+The QR code at the base joint of the index finger: Qindex base 
+The QR code where the base segment meets the middle segment: Qindex middle 
+The QR code at where the middle segment meets the tip segment: segment joint  Qindex tip
+The QR code at the end of the tip segment Qwrist end
+
+Additionally the following 5 quantities are known from the dimensions of the hand.
+
+The vector from the wrist center  to the center of rotation of the spread motion:: R*wrist to rot
+The vector from the spread rotation point to the base joint: R*rot to base
+The length of the first base segment: |Rbase to middle|
+The length of the middle finger segment: |Rmiddle to tip|
+The length of the tip finger segment: |Rtip to end|
+
+Now we form the following equations which establishes a relationship between the above known quantities and the 6 unknown angles we need to solve for. 
+
+Here R(, , ) is the rotation matrix that will rotate vector around the x axis by , around the y axis by  and around the z axis by .
+
+
+![](https://github.com/janakagoon/kisa/blob/main/misc/images/qr-code-solution-equations.png?raw=true)
+
+As we have six equations with six scalar unknowns, the above equations will yield the configuration of the wrist and the index fingers.
+
+These can be solved using one of many numerical linear algebra libraries that are available. 
+
 
 ## Appendix C: How to build the 32-motor motor controller and software libraries to command it.
 
