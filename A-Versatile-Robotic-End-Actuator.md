@@ -20,7 +20,7 @@ Terms:
 
 | Grasp | Illustration | Type | Can it be performed by the Actuator? | RA Image |
 | :--- | :--- | :--- | :--- | :--- |
-| Heavy Wrap - Large Diameter | ![Heavy Wrap - Large Diameter](https://drive.google.com/file/d/1gBR5jK-WYAGmkfUlt9wo-gvJrPSl-B2j/view?usp=sharing "Heavy Wrap - Large Diameter") | | | |
+
 
 ### Appendix B: Solution To The QR-Code Based Optical Configuration Detection Problem.
 
