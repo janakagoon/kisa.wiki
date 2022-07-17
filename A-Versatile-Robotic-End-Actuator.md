@@ -8,6 +8,9 @@
 
 ## Appendix A: List of Supported Grips
 
+![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-kitchen-small.png?raw=true)
+
+
 Cutkosky and Wright (1986b) studied various hand grasps used by technicians in a machine shop. Based on their observations they generated a taxonomy for human grips. They identified 16 grasps used in such a work environment.
 
 We have listed these below and noted whether or not they can be performed by the robotic actuator (RA). 
