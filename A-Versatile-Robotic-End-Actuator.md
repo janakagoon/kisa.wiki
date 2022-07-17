@@ -41,11 +41,11 @@ Terms:
 
 Optical configuration detection consists of three steps:
 
-1. Detecting all the observable QR codes in a video feed.
-2. Calculating the position of each QR code in the real world coordinate system.
-3. Solving for the joint flex angle using position of the QR codes obtained in step 2.
+1. Detecting all the observable QR codes in a video frame.
+2. Calculating the position of each QR code in the World coordinate system.
+3. Solving for the joint flex angles of the hand, using position of the QR codes obtained in step 2.
 
-Step 1 is achieved by detecting the QR codes and their bounding boxes in the video frame. There are existing cloud services that use ML to achieve this with high accuracy.
+Step 1 There are cloud services that use Machine Learning models to accomplish rapid and accurate detection of QR codes in a video feed. The output of these will be the bounding box of each QR code detected in the video frame.
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/QR-code-annotation.png?raw=true)
 
@@ -53,13 +53,13 @@ Step 2 is achieved by solving the Camera Equation below, using the results of St
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/camera-equation.png?raw=true)
 
-W=where:
-* `(u,v)` is the location of the QR code in the video frame.
+where:
+* `(u, v)` is the location of the QR code in the video frame.
 * `f_x`, `f_y` are the focal lengths of the camera.
-* `u_0` and `v_0` and camera distortion parameters which can be obtained by the manufacturer or measured using a reference card.
-* `s`  is a scaling factor in the image, which would be known.
-* The `r_ij` matrix is the camera's rotation matrix and `t_i` vector is the camera's translation vector. These can be measured directly. If the camera is fixed on the workbench, these will be static.
-* `(x,y,z)` are the coordinates of the QR code in the world coordinate system. Solving this equation will yield a line in the world coordinate system. The line will pass through the camera.
+* `u_0` and `v_0` and camera distortion parameters which can be obtained by the manufacturer.
+* `s`  is a scaling factor in the image, which would be known, form the camera zoom setting.
+* The `[r_ij]` matrix is the camera's rotation matrix and `(t_i)` vector is the camera's translation vector from the World coordinate system's origin. These can be measured directly. If the camera is fixed on the workbench, these will be static.
+* `(x,y,z)` are the coordinates of the QR code in the world coordinate system. Solving this equation will yield a line in the World coordinate system. The line will pass through the camera.
 
 The location of the QR code on this line can be obtained by calculating the distance of the QR code from the camera. This distance can be obtained by comparing the apparent width of the QR code in the image against the actual width, which is known.
 
@@ -67,49 +67,41 @@ Step 3: Once the location of a sufficient number of QR codes are obtained, we ca
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/index-finger-vectors-and-angles.png?raw=true)
 
-Let's say we are trying to figure out the configuration of the Index Finger.
+Let's say we are trying to figure out the configuration of the index finger.
 
 With reference to the figure above, this configuration is fully described by:
 
-The rotation of the wrist around to the y-axis in the world coordinate system: wrist,
-The rotation of the wrist around to the x-axis in the world coordinate system: wrist, 
-The rotation of the finger spreading bearing of the index finger, from the straight position of the finger:  index rot
+* The rotation of the wrist around to the y-axis in the world coordinate system: `THETA_wrist`,
+* The rotation of the wrist around to the x-axis in the world coordinate system: 'PHI_wrist`, 
+* How much the finger has spread out form the straight position:  `THETA_index_rot`
+* The flex of the first joint of the index finger. This is the joint that connects it to the palm. `THETA_index_base`
+* The flex of the middle joint, from the straight position relative to the previous segment. When the middle segment is parallel to the base segment this angle is zero.:  `THETA_index_middle`:
+* The flex of joint closest to the tip: `THETA_index_tip`
 
+To fully describe the configuration of the index finger, we need to solve for these six angles.
 
-
-
-
-
-The flex of the base joint of the index finger, from the straight position, relative to the palm:  index base
-The flex of the middle joint, from the straight position relative to the previous segment:  index middle. When the middle segment is parallel to the base segment then this angle is zero.
-
-
-The flex of the tip joint, from the straight position relative to the previous segment:  index tip. When the tip segment is parallel to the middle segment, then this angle is zero.
-
-To fully describe the configuration of the index finger, we need to solve for these angles.
-
-Now let us derive the positions of all the QR codes - whose locations are known in the world coordinate system, in terms of the angles and vectors described above.
+Now let us derive the positions of all the QR codes - whose locations are known in the World coordinate system - in terms of the angles and vectors described above.
 
 For simplicity, let's assume the QR codes are located at the following locations:
 
-The QR code at the center of the wrist: Qwrist
-The QR code at the point where the palm meets the finger, around which it rotates when spreading in and out: Qindex rot
-The QR code at the base joint of the index finger: Qindex base 
-The QR code where the base segment meets the middle segment: Qindex middle 
-The QR code at where the middle segment meets the tip segment: segment joint  Qindex tip
-The QR code at the end of the tip segment Qwrist end
+* The QR code at the center of the wrist: `Q_wrist`
+* The QR code at the point where the palm meets the finger, around which it rotates when spreading in and out: `Q_index_rot`
+* The QR code at the base joint of the index finger: `Q_index_base`
+* The QR code where the base segment meets the middle segment: `Q_index_middle`
+* The QR code at where the middle segment meets the tip segment: `Q_index_tip`
+* The QR code at the end of the tip segment: `Q_index_end`
 
 Additionally the following 5 quantities are known from the dimensions of the hand.
 
-The vector from the wrist center  to the center of rotation of the spread motion:: R*wrist to rot
-The vector from the spread rotation point to the base joint: R*rot to base
-The length of the first base segment: |Rbase to middle|
-The length of the middle finger segment: |Rmiddle to tip|
-The length of the tip finger segment: |Rtip to end|
+* The vector from the center of the wrist `Q_wrist` to the center of rotation of the spread motion `Q_index_rot`:  `R^prime _wrist_to_rot`
+* The vector from the center of rotation of the spread motion `Q_index_rot`, to the point to the base joint `Q_index_base`: `R^prime _rot_to_base`
+* The length of the first base segment: `|R_base_to_middle|`
+* The length of the middle finger segment: `|R_middle_to_tip|`
+* The length of the tip finger segment: `|R_tip to end|`
 
 Now we form the following equations which establishes a relationship between the above known quantities and the 6 unknown angles we need to solve for. 
 
-Here R(, , ) is the rotation matrix that will rotate vector around the x axis by , around the y axis by  and around the z axis by .
+Here R(PHI, THETA, RHO) is the rotation matrix that will rotate any vector around the x axis by PHI , around the y axis by THETA and around the z axis by RHO.
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/qr-code-solution-equations.png?raw=true)
 
