@@ -2,7 +2,7 @@
 |-|-|
 |![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true)|![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true)|
 
-## Demonstration Video
+## Demonstration Video (Click to Play) 
 
 [![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/waDG-JWzCfU/0.jpg)](https://www.youtube.com/watch?v=waDG-JWzCfU)
 
