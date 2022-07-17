@@ -51,6 +51,22 @@ Step 1 is achieved by detecting the QR codes and their bounding boxes in the vid
 
 ![](https://github.com/janakagoon/kisa/blob/main/misc/images/QR-code-annotation.png?raw=true)
 
+Step 2 is achieved by solving the Camera Equation below, using the results of Step 1.
+
+![](https://github.com/janakagoon/kisa/blob/main/misc/images/camera-equation.png?raw=true)
+
+W=where:
+* `(u,v)` is the location of the QR code in the video frame.
+* `f_x`, `f_y` are the focal lengths of the camera.
+* `u_0` and `v_0` and camera distortion parameters which can be obtained by the manufacturer or measured using a reference card.
+* `s`  is a scaling factor in the image, which would be known.
+* The `r_ij` matrix is the camera's rotation matrix and `t_i` vector is the camera's translation vector. These can be measured directly. If the camera is fixed on the workbench, these will be static.
+* `(x,y,z)` are the coordinates of the QR code in the world coordinate system. Solving this equation will yield a line in the world coordinate system. The line will pass through the camera.
+
+The location of the QR code on this line can be obtained by calculating the distance of the QR code from the camera. This distance can be obtained by comparing the apparent width of the QR code in the image against the actual width, which is known.
+
+Step 3: Once the location of a sufficient number of QR codes are obtained, we can solve for the configuration of the hand as follows.
+
 
 ## Appendix C: How to build the 32-motor motor controller and software libraries to command it.
 
