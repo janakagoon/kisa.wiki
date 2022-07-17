@@ -13,7 +13,7 @@ To build the controller you will need:
 | | | |
 |-|-|-|
 | x1 | Raspberry Pi | ![](https://github.com/janakagoon/kisa/blob/main/misc/images/raspberry-pi-top-view.png?raw=true) |
-| x5 | Eight relays 8-Layer Stackable HAT for Raspberry Pi from Sequant Microsystems. Can be bought from here: https://sequentmicrosystems.com/products/raspberry-pi-relays-stackable-card | ![](https://github.com/janakagoon/kisa/blob/main/misc/images/8-relay-board.png?raw=true) |
+| x5 | Eight relays 8-Layer Stackable HAT for Raspberry Pi from Sequant Microsystems. (https://sequentmicrosystems.com/products/raspberry-pi-relays-stackable-card) | ![](https://github.com/janakagoon/kisa/blob/main/misc/images/8-relay-board.png?raw=true) |
 | 10 feet of wires. Ideally of 4 different colors. | Used to make the H-bridges that will control the motors.  | ![](https://github.com/janakagoon/kisa/blob/main/misc/images/h-bridges-closeup.png?raw=true) |
 
 
