@@ -1,6 +1,6 @@
 | | |
 |-|-|
-|![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true)|(https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true)|
+|![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true)|![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true)|
 
 ## Demonstration Video
 
