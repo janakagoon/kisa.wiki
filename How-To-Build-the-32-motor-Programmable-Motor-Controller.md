@@ -51,8 +51,11 @@ You will need to wire together pairs of relays on each board as shown, according
 * The relay 1's COM connector - the white wire - and relay 2's COM connector - the black wire - are connected to the motor's terminals.
 
 WARNING! WARNING! WARNING!
+
 WARNING! WARNING! WARNING! Plugging in the COM wires in to the power supply will destroy the relay board!
+
 WARNING! WARNING! WARNING! So make sure you don't do that accidentally.
+
 WARNING! WARNING! WARNING!
 
 The software libraries that can be used to command this motor controller is found here:
