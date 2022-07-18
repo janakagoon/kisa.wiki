@@ -50,6 +50,11 @@ You will need to wire together pairs of relays on each board as shown, according
 * Relay 1 and relay 2's -12 volt connector - the blue wires - are connected together and plugged in to the power supply's -12 V connector
 * The relay 1's COM connector - the white wire - and relay 2's COM connector - the black wire - are connected to the motor's terminals.
 
+WARNING! WARNING! WARNING!
+WARNING! WARNING! WARNING! Plugging in the COM wires in to the power supply will destroy the relay board!
+WARNING! WARNING! WARNING! So make sure you don't do that accidentally.
+WARNING! WARNING! WARNING!
+
 The software libraries that can be used to command this motor controller is found here:
 
 https://github.com/janakagoon/kisa/tree/main/lib
