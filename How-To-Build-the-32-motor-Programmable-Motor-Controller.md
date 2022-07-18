@@ -58,6 +58,18 @@ So make sure you don't do that accidentally.
 
 WARNING! WARNING! WARNING!
 
-The software libraries that can be used to command this motor controller is found here:
+### Control Software
 
-https://github.com/janakagoon/kisa/tree/main/lib
+To set and get a relay, start from this file:
+
+```
+https://github.com/janakagoon/kisa/blob/main/lib/relay.go
+```
+
+The data types for defining H-bridges and motors as high level objects, see here:
+
+```
+https://github.com/janakagoon/kisa/blob/main/lib/motion.go
+```
+
+This was specific to the robotic end actuator, but you could probably copy and past most of it for other applications. 
