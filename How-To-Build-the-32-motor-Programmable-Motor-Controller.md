@@ -52,9 +52,9 @@ You will need to wire together pairs of relays on each board as shown, according
 
 WARNING! WARNING! WARNING!
 
-WARNING! WARNING! WARNING! Plugging in the COM wires in to the power supply will destroy the relay board!
+Plugging in the COM wires in to the power supply will destroy the relay board!
 
-WARNING! WARNING! WARNING! So make sure you don't do that accidentally.
+So make sure you don't do that accidentally.
 
 WARNING! WARNING! WARNING!
 
