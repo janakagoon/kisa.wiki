@@ -6,7 +6,7 @@
 
 [![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/waDG-JWzCfU/0.jpg)](https://www.youtube.com/watch?v=waDG-JWzCfU)
 
-## Flythroughs
+## Fly-Through Videos (Click to Play)
 
 [![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/6SOCoPpx5d4/0.jpg)](https://www.youtube.com/watch?v=6SOCoPpx5d4)
 
