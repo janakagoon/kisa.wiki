@@ -1,9 +1,9 @@
 | | |
 |-|-|
 
-<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true" height="100">
+<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true" height="150">
 
-<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true" height="100">
+<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true" height="150">
 
 ## Demonstration Video (Click to Play) 
 
