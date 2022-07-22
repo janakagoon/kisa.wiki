@@ -1,24 +1,19 @@
-| | |
-|-|-|
-
-<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true" height="150">
-
-<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true" height="150">
-
 ## Demonstration Video (Click to Play) 
 
 [![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/waDG-JWzCfU/0.jpg)](https://www.youtube.com/watch?v=waDG-JWzCfU)
 
 ## Fly-Through Videos (Click to Play)
 
+
 | | | |
 |-|-|-|
 |[![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/6SOCoPpx5d4/0.jpg)](https://www.youtube.com/watch?v=6SOCoPpx5d4)|[![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/lXHCQ28MPKY/0.jpg)](https://www.youtube.com/watch?v=lXHCQ28MPKY)|[![Demonstration Video of Robotic Actuator](https://img.youtube.com/vi/2JxnCmN5SNg/0.jpg)](https://www.youtube.com/watch?v=2JxnCmN5SNg)|
 
+| | | |
+|-|-|-|
+<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-cat-tree-small.png?raw=true" height="150"> |<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-supermarket-small.png?raw=true" height="150"> |<img src="https://github.com/janakagoon/kisa/blob/main/misc/images/robot-kitchen-small.png?raw=true" height="150"> |
+
 ## Appendix A: List of Supported Grips
-
-![](https://github.com/janakagoon/kisa/blob/main/misc/images/robot-kitchen-small.png?raw=true)
-
 
 Cutkosky and Wright (1986b) studied various hand grasps used by technicians in a machine shop. Based on their observations they generated a taxonomy for human grips. They identified 16 grasps used in such a work environment.
 
